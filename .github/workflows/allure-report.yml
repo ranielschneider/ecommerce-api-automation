@@ -40,7 +40,7 @@ jobs:
           key: allure-${{ runner.os }}-${{ hashFiles('pom.xml') }}
 
       - name: Run API tests and generate Allure report
-        run: mvn -B clean test allure:report
+        run: mvn -B clean test io.qameta.allure:allure-maven:2.15.0:report
 
       - name: Upload report for GitHub Pages
         uses: actions/upload-pages-artifact@v3
